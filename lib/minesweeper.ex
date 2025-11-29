@@ -13,6 +13,6 @@ defmodule Minesweeper do
 
   """
   def hello do
-    :world
+    Board.build(3, 4)
   end
 end
